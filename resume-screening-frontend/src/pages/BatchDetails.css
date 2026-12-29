@@ -1,0 +1,135 @@
+
+.batch-details-page {
+    min-height: 100vh;
+    padding: 40px;
+    background: #f5f7fb;
+}
+
+.batch-details-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.batch-details-header h1 {
+    color: #172554;
+    margin: 0 0 8px;
+    font-size: 30px;
+}
+
+.batch-details-header p {
+    color: #64748b;
+    margin: 0;
+}
+
+.batch-summary-card,
+.batch-resumes-section {
+    background: white;
+    padding: 25px;
+    border-radius: 14px;
+    border: 1px solid #e2e8f0;
+    margin-bottom: 25px;
+}
+
+.batch-summary-card h2 {
+    color: #1e293b;
+    margin: 0 0 10px;
+}
+
+.batch-summary-card > p {
+    color: #64748b;
+    font-size: 14px;
+}
+
+.batch-summary-counts {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.batch-summary-counts div {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    padding: 16px;
+    background: #f8fafc;
+    border-radius: 10px;
+}
+
+.batch-summary-counts strong {
+    color: #172554;
+    font-size: 24px;
+}
+
+.batch-summary-counts span {
+    color: #64748b;
+    font-size: 12px;
+}
+
+.batch-resumes-section h2 {
+    color: #1e293b;
+    margin: 0 0 20px;
+}
+
+.batch-resumes-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.batch-resumes-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.batch-resumes-table th,
+.batch-resumes-table td {
+    padding: 14px;
+    border-bottom: 1px solid #e2e8f0;
+    white-space: nowrap;
+    font-size: 13px;
+}
+
+.batch-resumes-table th {
+    background: #f8fafc;
+    color: #475569;
+}
+
+.batch-resumes-table td {
+    color: #334155;
+}
+
+.batch-resumes-table a {
+    color: #2563eb;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.batch-resumes-table a:hover {
+    text-decoration: underline;
+}
+
+.batch-details-error {
+    color: #dc2626;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+@media (max-width: 700px) {
+    .batch-details-page {
+        padding: 20px;
+    }
+
+    .batch-details-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .batch-summary-counts {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}

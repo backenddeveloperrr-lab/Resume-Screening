@@ -1,0 +1,21 @@
+INFO:     127.0.0.1:55006 - "POST /api/resumes/process-file?filename=a4e9d875-dc74-470f-901b-8e445f872fd1.pdf HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55036 - "POST /api/resumes/process-file?filename=c22bdd88-2a85-41d6-9ee6-37873fc206bf.pdf HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55122 - "POST /api/resumes/extract-file?filename=a4e9d875-dc74-470f-901b-8e445f872fd1.pdf HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55197 - "POST /api/resumes/process-file?filename=18275da2-5559-417a-98af-ff952dbae391.pdf HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55286 - "POST /api/resumes/process-file?filename=92d53481-47f8-4de1-a8b9-ceb81c102b3b.pdf HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55435 - "POST /api/resumes/process-file?filename=6e0118c8-97ee-43ff-b668-cd27d19a26bc.pdf HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55472 - "POST /api/resumes/process-file?filename=5f2962b4-f73a-462b-a74b-33be239340c9.pdf HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55487 - "POST /api/resumes/process-file?filename=ea977837-71ab-40a5-84b7-d037f27c5b41.pdf HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55496 - "POST /api/resumes/process-file?filename=1c9f917c-8f72-4c58-8c7a-e4d2bdc7ab13.pdf HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55995 - "POST /api/resumes/process-file?filename=a2ffdca0-d32c-4e4b-b2e9-694f425b6fa6.pdf HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56001 - "POST /api/resumes/process-file?filename=cf1220ce-5b69-43c5-8cb7-4a29d69f75f0.pdf HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56651 - "POST /api/resumes/process-file?filename=66d17713-213e-4d2e-a9a7-ae43fd64ed54.pdf HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56651 - "POST /api/resumes/process-file?filename=4be9035e-8bc9-4a7b-84d8-8ff185f9973b.pdf HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56651 - "POST /api/resumes/process-file?filename=4282ddb4-b706-4009-997b-23a80e0232a6.pdf HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:56652 - "POST /api/resumes/process-file?filename=6f73bba7-1f18-47f7-9413-8c3b51ee43e2.pdf HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56652 - "POST /api/resumes/process-file?filename=52120b58-347e-4715-b3a7-88848579bca3.pdf HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56652 - "POST /api/resumes/process-file?filename=ffb56446-9ffc-4caf-928b-133884b42237.pdf HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56687 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56720 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56723 - "POST /api/resumes/process-text HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56725 - "POST /api/resumes/process-text HTTP/1.1" 200 OK
