@@ -1,8 +1,9 @@
 FROM maven:3.9-eclipse-temurin-21 AS build
 WORKDIR /app
+RUN echo '<settings><mirrors><mirror><id>google</id><mirrorOf>central</mirrorOf><url>https://maven-central.storage-download.googleapis.com/maven2/</url></mirror></mirrors></settings>' > settings.xml
 COPY pom.xml .
 COPY src ./src
-RUN mvn -B clean package -DskipTests > build.log 2>&1 || (grep -E "FATAL|ERROR" build.log | head -8; exit 1)
+RUN mvn -B -s settings.xml clean package -DskipTests > build.log 2>&1 || (grep -E "FATAL|ERROR" build.log | head -8; exit 1)
 
 FROM eclipse-temurin:21-jre
 WORKDIR /app
